@@ -1,6 +1,6 @@
 ### Tools
-1. Drone screw
-2. Drone painter
+1. [Drone screw](https://github.com/WilliamEz/CustomDrones/wiki/Tools#drone-screw)
+2. [Drone painter](https://github.com/WilliamEz/CustomDrones/wiki/Tools#drone-painter)
 
 ---
 # Drone screw
