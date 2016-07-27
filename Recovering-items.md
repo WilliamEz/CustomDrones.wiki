@@ -1,4 +1,4 @@
-### To recover battery or health of the drone, you either right click the right item on the drone, apply the item in the slot at the middle of the drone screen, or leave the item in the drone inventory, and it'll be consumed automatically when needed.
+### To recover battery or health of the drone, you either right click the item on the drone, apply the item in the slot at the middle of the drone screen, or leave the item in the drone inventory, and it'll be consumed automatically when needed.
 
 # Recover battery
 The items to recover battery are:
