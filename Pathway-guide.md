@@ -29,15 +29,57 @@ And finally, you can craft your drone
 
 ---
 # Making a module
+Drones can do nothing by themselves (beside looking cool!). They need modules, the things that give drones functions.
+To make a functional module, you first craft a module place holder
+![Module Place Holder 1](http://i.imgur.com/hNKZKBM.png)
+![Module Place Holder 2](http://i.imgur.com/Xqccx2Q.png)
+![Module Place Holder 3](http://i.imgur.com/BmKI0Ox.png)
+![Module Place Holder 4](http://i.imgur.com/Zxw19rS.png)
 
+Everything from drone parts to drone modules have 4 tiers (I, II, III, and IV). Better modules are of higher tier.  
+With those place holders, craft the modules you want. For starters I recommend always having Items Inventory module and Manual Control movement module installed.  
+
+Craft modules from the list [here](https://github.com/WilliamEz/CustomDrones/wiki/Modules)
 
 ---
 # Installing a module
-
+There are 2 ways to install modules.
+The easy way: right click the drone with a module in your hand.
+The hard way: you need a controller. Read further.
+![Module install](http://i.imgur.com/V19EhnB.png)
 
 ---
 # Controlling your drone
+All those previous steps are just preparing for your drone. Now here comes the fun part
+To control your drone you need a Drone Flyer (or just call it a controller)
+![Flyer](http://i.imgur.com/R3W10FR.png)
 
+Right click your newly made drone with the controller. And the controller will connect with the drone.
+![Connect](http://i.imgur.com/mWH9ZWt.png)
+
+Read [Drone controlling](https://github.com/WilliamEz/CustomDrones/wiki/Drone-controlling) to understand more about the controller and controlling drones
+
+You have connected a controller to a drone. Now right click the controller, and you'll see the controller screen
+![Controller screen](http://i.imgur.com/xuwRPmN.png)
+
+Make sure you have installed Manual Control movement module i said before. Then press "Switch mode" once, and then "Switch drone mode" twice. Now the controller mode is "targeting" and drone mode is "manual control".
+
+Exit the screen, look around, and see the drone following your cross-hair!!!
+![Fly drone](http://i.imgur.com/qzsEecN.png)
+
+To stop controlling drone, either press the switch buttons again, or don't hold the controller in your hand anymore.
 
 ---
 # Healing your drone
+You've flown the drone for a while, now it's about to run out of battery. Or maybe you let some crazy guys hit your drone repeatedly, and it is about to run out of health. Now you need to refill battery or recover health for your drone.
+
+To do that you need to open your drone screen. Either right click your drone with an empty hand, or sneak-right click to open drone screen.
+So many parameters there, but for now focus on the item slot at the middle. Put the recovering items there and press "Apply item" 
+![Apply item](http://i.imgur.com/sMH70Op.png)
+
+Read the list of [Recovering items here](https://github.com/WilliamEz/CustomDrones/wiki/Recovering-items)
+
+---
+Good job getting here!
+Now make better drones, install better modules, and be more awesome!
+Go back to [homepage](https://github.com/WilliamEz/CustomDrones/wiki)
