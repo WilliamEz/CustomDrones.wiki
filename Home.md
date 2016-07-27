@@ -5,11 +5,12 @@ Here you will be able to find all necessary information and guides for CustomDro
 ---
 
 ## Pathway guide
-* Getting the necessary materials
-* Making your first drone
-* Controlling your drone
-* Making a module
-* Installing a module
+* [Getting the necessary materials](https://github.com/WilliamEz/CustomDrones/wiki/Pathway-guide#getting-the-necessary-materials)
+* [Making your first drone](https://github.com/WilliamEz/CustomDrones/wiki/Pathway-guide#making-your-first-drone)
+* [Making a module](https://github.com/WilliamEz/CustomDrones/wiki/Pathway-guide#making-a-module)
+* [Installing a module](https://github.com/WilliamEz/CustomDrones/wiki/Pathway-guide#installing-a-module)
+* [Controlling your drone](https://github.com/WilliamEz/CustomDrones/wiki/Pathway-guide#controlling-your-drone)
+* [Healing your drone](https://github.com/WilliamEz/CustomDrones/wiki/Pathway-guide#healing-your-drone)
 
 ---
 
