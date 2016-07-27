@@ -14,8 +14,9 @@ Here you will be able to find all necessary information and guides for CustomDro
 
 ---
 
-## Detailed wiki
-* Drones
+## Wiki list
+* [Drones](https://github.com/WilliamEz/CustomDrones/wiki/Drone)
 * [Modules](https://github.com/WilliamEz/CustomDrones/wiki/Modules)
-* Tools for drone
-* Drone controlling
+* [Tools](https://github.com/WilliamEz/CustomDrones/wiki/Tools)
+* [Recovering items](https://github.com/WilliamEz/CustomDrones/wiki/Recovering-items)
+* [Drone controlling](https://github.com/WilliamEz/CustomDrones/wiki/Drone-controlling)
