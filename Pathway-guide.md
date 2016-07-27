@@ -28,4 +28,16 @@ And finally, you can craft your drone
 ![Drone](http://i.imgur.com/9q5cbPc.png)
 
 ---
+# Making a module
+
+
+---
+# Installing a module
+
+
+---
 # Controlling your drone
+
+
+---
+# Healing your drone
