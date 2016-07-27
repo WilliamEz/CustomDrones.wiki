@@ -16,7 +16,11 @@ Here you will be able to find all necessary information and guides for CustomDro
 
 ## Wiki list
 * [Drones](https://github.com/WilliamEz/CustomDrones/wiki/Drone)
+    * [Drone controlling](https://github.com/WilliamEz/CustomDrones/wiki/Drone-controlling)
+* Mobs
+    * Baby drone
+    * Big baby drone
 * [Modules](https://github.com/WilliamEz/CustomDrones/wiki/Modules)
-* [Tools](https://github.com/WilliamEz/CustomDrones/wiki/Tools)
-* [Recovering items](https://github.com/WilliamEz/CustomDrones/wiki/Recovering-items)
-* [Drone controlling](https://github.com/WilliamEz/CustomDrones/wiki/Drone-controlling)
+* Items
+    * [Tools](https://github.com/WilliamEz/CustomDrones/wiki/Tools)
+    * [Recovering items](https://github.com/WilliamEz/CustomDrones/wiki/Recovering-items)
