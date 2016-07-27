@@ -24,4 +24,4 @@ Here you will be able to find all necessary information and guides for CustomDro
 * Items
     * [Tools](https://github.com/WilliamEz/CustomDrones/wiki/Tools)
     * [Recovering items](https://github.com/WilliamEz/CustomDrones/wiki/Recovering-items)
-    * [Plasma guns](https://github.com/WilliamEz/CustomDrones/wiki/Tools)
+    * [Plasma guns](https://github.com/WilliamEz/CustomDrones/wiki/Plasma-guns)
