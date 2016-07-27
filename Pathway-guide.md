@@ -27,6 +27,8 @@ After the plates, you need to craft 1 drone chip, 1 drone core, 3 drone casings,
 And finally, you can craft your drone
 ![Drone](http://i.imgur.com/9q5cbPc.png)
 
+### Right click the drone item on the ground to spawn your drone.
+
 ---
 # Making a module
 Drones can do nothing by themselves (beside looking cool!). They need modules, the things that give drones functions.
