@@ -18,3 +18,4 @@ Here you will be able to find all necessary information and guides for CustomDro
 * Drones
 * [Modules](https://github.com/WilliamEz/CustomDrones/wiki/Modules)
 * Tools for drone
+* Drone controlling
