@@ -79,7 +79,8 @@ To do that you need to open your drone screen. Either right click your drone wit
 So many parameters there, but for now focus on the item slot at the middle. Put the recovering items there and press "Apply item" 
 ![Apply item](http://i.imgur.com/sMH70Op.png)
 
-Read the list of [Recovering items here](https://github.com/WilliamEz/CustomDrones/wiki/Recovering-items)
+Read the list of [Recovering items here](https://github.com/WilliamEz/CustomDrones/wiki/Recovering-items).  
+You can also install modules by placing them into that item slot and press "Install module" (button name changes depending on item placed in slot). That's the harder way.
 
 ---
 Good job getting here!
