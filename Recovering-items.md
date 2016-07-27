@@ -1,5 +1,7 @@
 ### To recover battery or health of the drone, you either right click the item on the drone, apply the item in the slot at the middle of the drone screen, or leave the item in the drone inventory, and it'll be consumed automatically when needed.
 
+Items will be consumed immediately until battery/health is full.
+
 # Recover battery
 The items to recover battery are:
 * Coal: 10 battery
@@ -10,7 +12,7 @@ The items to recover battery are:
 
 
 # Recover health
-The items to recover battery are:
+The items to recover health are:
 * Iron block: 10 health
 * Gold block: 20 health
 * Diamond block: 40 health
