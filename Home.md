@@ -15,6 +15,6 @@ Here you will be able to find all necessary information and guides for CustomDro
 ---
 
 ## Detailed wiki
-* Drone properties
-* Modules list
-* Recolor and remodel drone
+* Drones
+* [Modules](https://github.com/WilliamEz/CustomDrones/wiki/Modules)
+* Tools for drone
