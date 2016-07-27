@@ -66,14 +66,13 @@ To control your drone you need a Drone Flyer (or just call it a controller)
 Right click your newly made drone with the controller. And the controller will connect with the drone.
 ![Connect](http://i.imgur.com/mWH9ZWt.png)
 
-### Read [Drone controlling](https://github.com/WilliamEz/CustomDrones/wiki/Drone-controlling) to understand more about the controller and controlling drones
-
 ## Open the controller screen
 You have connected a controller to a drone. Now right click the controller, and you'll see the controller screen
 ![Controller screen](http://i.imgur.com/xuwRPmN.png)
 
 ## Switch it on!
 Make sure you have installed Manual Control movement module i said before. Then press "Switch mode" once, and then "Switch drone mode" twice. Now the controller mode is "targeting" and drone mode is "manual control".
+![Controller on](http://i.imgur.com/zApOEKP.png)
 
 ## Fly that s*it!
 Exit the screen, look around, and see the drone following your cross-hair!!!
@@ -81,6 +80,8 @@ Exit the screen, look around, and see the drone following your cross-hair!!!
 
 ## Stop flying!
 To stop controlling drone, either press the switch buttons again, or don't hold the controller in your hand anymore.
+
+### Read [Drone controlling](https://github.com/WilliamEz/CustomDrones/wiki/Drone-controlling) to understand more about the controller and controlling drones
 
 ---
 # Healing your drone
@@ -99,6 +100,6 @@ Read the list of [Recovering items here](https://github.com/WilliamEz/CustomDron
 You can also install modules by placing them into that item slot and press "Install module" (button name changes depending on item placed in slot). That's the harder way.
 
 ---
-Good job getting here!
-Now make better drones, install better modules, and be more awesome!
-Go back to [homepage](https://github.com/WilliamEz/CustomDrones/wiki)
+### Good job getting here!
+### Now make better drones, install better modules, and be more awesome!
+### Go back to [homepage](https://github.com/WilliamEz/CustomDrones/wiki)
