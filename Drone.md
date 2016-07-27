@@ -1,0 +1,1 @@
+Stuffs about drone and properties
