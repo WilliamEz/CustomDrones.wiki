@@ -22,4 +22,4 @@ For example, your drone is having 9020/10000 battery (current/max).
 You recover battery using a stack of iron ingot (100 battery each) with 1 of the 3 ways.  
 It'll take 10 iron ingots to bring the battery to maximum (10020 in fact) and then 20 left over battery will be wasted.  
 And there's nothing you can do about it.  
-Same thing happen with health.  
+Same thing happen to health.  
