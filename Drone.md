@@ -19,11 +19,11 @@ The second one allows you to modify mods, view the inventory and some basic info
 ---
 # Drone information
 Let's go though the information one by one
-![](http://i.imgur.com/nPKq8Tc.png)
+![](http://i.imgur.com/nPKq8Tc.png)  
 This piece shows the parts the drone is made up of, the frequency of the drone (only changeable through the Drone flyer), the drone's current flying mode (manual control, or follow player, or off,...), and the Estimated Fly Time (EFT).  
 The EFT is a raw calculation of how long the drone will continue to fly (if it is flying), without taking non-continuous mods into consideration. (e.g.: Shooting mod only shoot periodically, each shot consumes battery, but it is not continuous, so that consumption is not taken into estimation)
   
-![](http://i.imgur.com/sZkqOZK.png)
+![](http://i.imgur.com/sZkqOZK.png)  
 This piece shows the drone's inner properties
 * Mods: 4/4 - means 4 mods installed over the maximum of 4 mods
 * Max mod rank: 2 - means the maximum rank of the installing mod is II (gold)
@@ -31,14 +31,14 @@ This piece shows the drone's inner properties
 * Health: 17/20 - current health/maximum health (2 health = 1 heart)
 * Battery: 0/1200 - current battery/maximum battery
   
-![](http://i.imgur.com/HerJhzC.png)
+![](http://i.imgur.com/HerJhzC.png)  
 This is where you put mods or recovering items. Then press the button on the left. The result will be displayed below.
   
-![](http://i.imgur.com/Plh3EKs.png)
+![](http://i.imgur.com/Plh3EKs.png)  
 This piece shows the installed mods. But you can do nothing with them unless you use the Remote screen.
   
-![](http://i.imgur.com/VbHLeNN.png)
+![](http://i.imgur.com/VbHLeNN.png)  
 This button turns your drone back to an item, so you can store it easily.
   
-![](http://i.imgur.com/BOuQa25.png)
+![](http://i.imgur.com/BOuQa25.png)  
 This is your drone's inventory and your inventory. If you have Items inventory installed, you can access those inventory slots.
