@@ -50,4 +50,10 @@ But that's not enough, those are the modes to control the drone manually, hence 
 # Setting drone path
 It's cool to control your drone, but you can also assign a path to that drone, then it will continuously fly along that path until receiving further command.  
 To set the path to a drone, first you need to set drone mode to either Manual control, or Preset path. Then press "Record path" button.  
-Now you will be manually controlling your drone. This is when the drone is remembering the movements.
+Now you will be manually controlling your drone. This is when the drone is remembering the movements.  
+Once you are done "writing" the path, either left click or right click the controller, and the drone will remember that path forever.
+### Left click adds a loop path to the drone.
+A loop path means if the path is A -> B -> C -> D, the drone will fly A -> B -> C -> D -> A -> B -> ...
+
+### Right click adds a back-and-forth path to the drone.
+A loop path means if the path is A -> B -> C -> D, the drone will fly A -> B -> C -> D -> C -> B -> A -> B -> ...
