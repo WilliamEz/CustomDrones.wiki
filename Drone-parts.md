@@ -18,8 +18,8 @@ Whatever rank (I, II, III, IV) you use to craft, the resulting part will be of t
 
 ---
 # Drone crafting
-## Then you use the parts to make a drone
-### Note that the different parts don't need to be of the same rank when crafting a drone. You can use a chip MkI, a core MkIV, 3 casings MkIII, and 4 engines MkII, and you will get a drone with different part ranks.
+### Then you use the parts to make a drone
+Note that the different parts don't need to be of the same rank when crafting a drone. You can use a chip MkI, a core MkIV, 3 casings MkIII, and 4 engines MkII, and you will get a drone with different part ranks.
 ![](http://i.imgur.com/9q5cbPc.png)
 ![](http://i.imgur.com/Xy6nTde.png)
 
@@ -28,3 +28,17 @@ And here is the drone with different parts above next to a drone with all Mk.I p
 
 ---
 # Parts properties
+### Higher rank parts make your drones better in many kinds of ways.
+### Casing
+Better casing gives your drone more health (2 health = 1 heart), and more inventory slots.
+* Casing Mk.I: 10 health, 9 inventory slots
+* Casing Mk.II: 20 health, 18 inventory slots
+* Casing Mk.III: 40 health, 27 inventory slots
+* Casing Mk.IV: 60 health, 36 inventory slots
+
+### Chip
+Better chip gives your drone more mod slots, higher max mod rank, further controller range, and also mods installed will also have higher performance
+* Chip Mk.I: 3 mod slots, max mod rank I, 64m controller range
+* Chip Mk.II: 4 mod slots, max mod rank II, 128m controller range
+* Chip Mk.III: 6 mod slots, max mod rank III, 194m controller range
+* Chip Mk.IV: 8 mod slots, max mod rank IV, 256m controller range
