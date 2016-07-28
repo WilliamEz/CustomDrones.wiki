@@ -41,4 +41,4 @@ This piece shows the installed mods. But you can do nothing with them unless you
 This button turns your drone back to an item, so you can store it easily.
   
 ![](http://i.imgur.com/BOuQa25.png)  
-This is your drone's inventory and your inventory. If you have Items inventory installed, you can access those inventory slots.
+And this is your drone's inventory and your inventory. If you have Items inventory installed, you can access those inventory slots.
