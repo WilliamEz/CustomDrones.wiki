@@ -16,6 +16,8 @@ Here you will be able to find all necessary information and guides for CustomDro
 
 ## Wiki list
 * [Drones](https://github.com/WilliamEz/CustomDrones/wiki/Drone)
+    * [Drone screens](https://github.com/WilliamEz/CustomDrones/wiki/Drone#drone-screens)
+    * [Drone information](https://github.com/WilliamEz/CustomDrones/wiki/Drone#drone-information)
     * [Drone parts](https://github.com/WilliamEz/CustomDrones/wiki/Drone-parts)
     * [Drone controlling](https://github.com/WilliamEz/CustomDrones/wiki/Drone-controlling)
 * Mobs
