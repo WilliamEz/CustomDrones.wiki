@@ -3,8 +3,8 @@ Your drone will be your companion, your protector, your flyer, your best friend!
 A drone can take many shapes and colors, but this is the default appearance. You spawn the drone by using the drone item on a block.
 ![](http://i.imgur.com/Zm2m8ao.png)
 
-* Drone screens
-* Drone information
+* [Drone screens](https://github.com/WilliamEz/CustomDrones/wiki/Drone#drone-screens)
+* [Drone information](https://github.com/WilliamEz/CustomDrones/wiki/Drone#drone-information)
 * [Drone parts](https://github.com/WilliamEz/CustomDrones/wiki/Drone-parts)
 * [Drone controlling](https://github.com/WilliamEz/CustomDrones/wiki/Drone-controlling)
 
