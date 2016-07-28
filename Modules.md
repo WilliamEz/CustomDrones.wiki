@@ -122,7 +122,7 @@ Press "Install mod"
 ---
 # Module screen
 ### Open the controller screen. If you are controlling a drone, you will see the button "Remote screen". Click it.
-![](http://i.imgur.com/YL2VGb5.png)
+![](http://i.imgur.com/DtW72eo.png)
 
 ### You will see a list of installed mods, click one and it will display the functions of that mod. There you can edit the functions of the mod, disable the mod, or uninstall the mod.
-![](http://i.imgur.com/Kx2QSuR.png)
+![](http://i.imgur.com/A2zvpAb.png)
