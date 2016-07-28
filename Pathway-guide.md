@@ -17,13 +17,13 @@ Beside drone bits, you'll also need 1 blaze powder, 21 redstones, 28 diamonds, a
 Once you have enough material said above, let's start making your drone part by part.
 First item, the base for all the parts: the Composite Fiber Plate MK.I (MK.? is the rank of the item)
 54 plates will be sufficient for a drone.
-![Plate mkI](http://i.imgur.com/hY7Fpbu.png)
+![Plate mkI](http://i.imgur.com/wqbN64R.png)
 
 ## Make the parts
 After the plates, you need to craft 1 drone chip, 1 drone core, 3 drone casings, and 4 drone engines
 ![Chip](http://i.imgur.com/KmLnZU7.png)
 ![Core](http://i.imgur.com/blxsLk7.png)
-![Casing](http://i.imgur.com/sELCyY3.png)
+![Casing](http://i.imgur.com/QKDWJea.png)
 ![Engine](http://i.imgur.com/M2ZQ55N.png)
 
 ## And finally, you can craft your drone
@@ -68,11 +68,11 @@ Right click your newly made drone with the controller. And the controller will c
 
 ## Open the controller screen
 You have connected a controller to a drone. Now right click the controller, and you'll see the controller screen
-![Controller screen](http://i.imgur.com/xuwRPmN.png)
+![Controller screen](http://i.imgur.com/DtW72eo.png)
 
 ## Switch it on!
 Make sure you have installed Manual Control movement module i said before. Then press "Switch mode" once, and then "Switch drone mode" twice. Now the controller mode is "targeting" and drone mode is "manual control".
-![Controller on](http://i.imgur.com/zApOEKP.png)
+![Controller on](http://i.imgur.com/0EiDlsQ.png)
 
 ## Fly that s*it!
 Exit the screen, look around, and see the drone following your cross-hair!!!
