@@ -42,3 +42,18 @@ Better chip gives your drone more mod slots, higher max mod rank, further contro
 * Chip Mk.II: 4 mod slots, max mod rank II, 128m controller range
 * Chip Mk.III: 6 mod slots, max mod rank III, 194m controller range
 * Chip Mk.IV: 8 mod slots, max mod rank IV, 256m controller range
+
+### Core
+Better core gives your drone more battery, and higher base attack
+* Core Mk.I: 400 battery, 0.5 heart base attack
+* Core Mk.II: 1200 battery, 1 heart base attack
+* Core Mk.III: 5200 battery, 1.5 heart base attack
+* Core Mk.IV: 13200 battery, 2 heart base attack
+
+### Engine
+Better engines means faster drone
+* Engine Mk.I: 5m/s max speed (a bit faster than walking, and a bit slower than sprinting)
+* Engine Mk.II: 10m/s max speed
+* Engine Mk.III: 20m/s max speed
+* Engine Mk.IV: 30m/s max speed (a bit faster than sprint-flying)
+  
