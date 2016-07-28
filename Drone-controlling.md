@@ -34,3 +34,20 @@ Remember, anyone who knows your drone's frequency will be able to do those tasks
 
 ---
 # Flying the drone
+To fly a drone you need to hold a controller that is connected to the drone.  
+Now first open the controller screen, and switch the controller mode to something other than "off". You will see the modes are:
+* Targeting: the drone will fly to your crosshair. If you are looking at a door, the drone flies to that door; if you are looking at a pig, the drone flies to that pig.
+* Directing: (this mode is not easy to use at all) the drone's flying direction is your looking direction. If you are looking west, the drone flies west, if you are looking down, the drone flies down. If you are spinning, the drone flies in a circle.
+* Buttons: you control the drone with WASD, Jump, and Sneak. Make sure the drone is in your view, or else the movement will be hard to predict. W and S moves the drone up and down your screen, A and D moves the drone sideway of your screen. Jumping moves the drone away from you, and Sneaking moves the drone towards you. If you are in camera mode or if the drone is picking you up, then the drone flies like if you are flying.  
+  
+But that's not enough, those are the modes to control the drone manually, hence you need to switch the drone to "Manual control" mode. If you have the proper mods installed, switch through the drone modes and you will see these modes:
+* Hovering: the drone hovers about 1 block above a surface. The drone never moves.
+* Manual control: the drone is controlled by the controller (mods that move the drone like mining or return on low battery can not move the drone, since you are controlling it).
+* Preset path: the drone flies in a preset path. Mods can move the drone willingly.
+* Follow controller: the drone follows you. Mods can move the drone willingly.
+
+---
+# Setting drone path
+It's cool to control your drone, but you can also assign a path to that drone, then it will continuously fly along that path until receiving further command.  
+To set the path to a drone, first you need to set drone mode to either Manual control, or Preset path. Then press "Record path" button.  
+Now you will be manually controlling your drone. This is when the drone is remembering the movements.
