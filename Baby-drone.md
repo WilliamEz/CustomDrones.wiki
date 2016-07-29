@@ -8,7 +8,8 @@
 * When killed they drop drone bit, sometimes rare drone bit (aqua item name, used to make Homing plasma gun), and the parts they are made of.  
 * Baby drones always fly in a herd, which means quite close together. And if you attack one baby drone in a herd, all nearby baby drones will attack you.
 * Their engine rank(wing color) determines their flying speed, core rank(head color) determines attack power, casing rank - not detectable, determines health.
-* Hit not so hard, 0.5 - 2 hearts per hit
+* Hit pretty hard, 1-5 hearts per hit
+* For each part, the chances for the ranks are 53% rank I, 27% rank II, 13% rank III, 7% rank IV
 
 ## Color pattern
 You can easily see that they look quite different from each other.
