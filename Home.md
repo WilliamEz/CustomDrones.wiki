@@ -23,6 +23,7 @@ Here you will be able to find all necessary information and guides for CustomDro
 * Mobs
     * Baby drone
     * Big baby drone
+    * Wild part drone
 * [Modules](https://github.com/WilliamEz/CustomDrones/wiki/Modules)
 * Items
     * [Tools](https://github.com/WilliamEz/CustomDrones/wiki/Tools)
