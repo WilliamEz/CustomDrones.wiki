@@ -4,7 +4,7 @@
 ![](http://i.imgur.com/AGWWWr2.png)
 
 ## Spawn, Drops & Behavior
-* These babies can easily spawn in every biome in group of 1 to 8 drones.  
+* These babies can easily spawn in any biome in group of 1 to 8 drones.  
 * When killed they drop drone bit, sometimes rare drone bit (aqua item name, used to make Homing plasma gun), and the parts they are made of.  
 * Baby drones always fly in a herd, which means quite close together. And if you attack one baby drone in a herd, all nearby baby drones will attack you.
 * Their engine rank(wing color) determines their flying speed, core rank(head color) determines attack power, casing rank - not detectable, determines health.
