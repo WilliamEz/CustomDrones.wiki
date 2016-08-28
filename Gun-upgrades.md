@@ -41,5 +41,5 @@ For example, you have a Homing plasma gun with Scatter and Explosion installed, 
 * First, the battery cost is 10.
 * Second, the "homing" battery cost is 4 (square root of 16)
 * Third, the "additional cost" is: 1(scatter) + 10(explosion) = 11
-* Fourth, the "cost scale" is: 4(scatter) x 1(explosion) = 5
-* Finally, the total cost is (10 + 4 + 11) x 5 = 125 battery/shot
+* Fourth, the "cost scale" is: 4(scatter) x 1(explosion) = 4
+* Finally, the total cost is (10 + 4 + 11) x 4 = 100 battery/shot
