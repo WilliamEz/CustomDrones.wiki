@@ -29,3 +29,5 @@ Here you will be able to find all necessary information and guides for CustomDro
     * [Tools](https://github.com/WilliamEz/CustomDrones/wiki/Tools)
     * [Recovering items](https://github.com/WilliamEz/CustomDrones/wiki/Recovering-items)
     * [Plasma guns](https://github.com/WilliamEz/CustomDrones/wiki/Plasma-guns)
+* Structures
+    * [Drone Tower](https://github.com/WilliamEz/CustomDrones/wiki/Drone-Tower)
