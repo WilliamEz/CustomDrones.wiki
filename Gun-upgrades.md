@@ -1,5 +1,5 @@
 ## To upgrade
-To upgrade your guns, first you need to craft gun upgrades. Head straight to the crafter, go to "Upgrades" category and craft your upgrades!
+To upgrade your guns, first you need to craft gun upgrades. Head straight to the crafter, go to "Upgrades" category and craft your upgrades!  
 Note: all upgrades require a Chip MkI to craft.
 
 ## Upgrades
@@ -32,11 +32,11 @@ Example of a Homing plasma gun with Scatter and Explosion upgrades
 ![](http://i.imgur.com/haTQlDU.gif)
 
 ## Understanding battery cost
-You've seen something like +5 battery cost and/or x2 battery cost. The first is called "additional cost", and the latter is called "cost scale". If not stated then "additional cost" is 0 and "cost scale" is 1.
+You've seen something like +5 battery cost and/or x2 battery cost. The first is called "additional cost", and the latter is called "cost scale". If not stated then "additional cost" is 0 and "cost scale" is 1.  
 They work like this:
 * First add all "additional costs" from upgrades to the original 10+ battery/shot cost.
 * Then multiply the added cost with all the "cost scales" from upgrades to get the total cost.
-
+  
 For example, you have a Homing plasma gun with Scatter and Explosion installed, shooting at a sheep 16 blocks away.
 * First, the battery cost is 10.
 * Second, the "homing" battery cost is 4 (square root of 16)
