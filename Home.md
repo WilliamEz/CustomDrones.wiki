@@ -24,7 +24,9 @@ Here you will be able to find all necessary information and guides for CustomDro
     * [Baby drone](https://github.com/WilliamEz/CustomDrones/wiki/Baby-drone)
     * [Big baby drone](https://github.com/WilliamEz/CustomDrones/wiki/Big-baby-drone)
     * [Wild part drone](https://github.com/WilliamEz/CustomDrones/wiki/Wild-part-drone)
-* [Modules](https://github.com/WilliamEz/CustomDrones/wiki/Modules)
+* Upgrading stuffs 
+    * [Modules](https://github.com/WilliamEz/CustomDrones/wiki/Modules)
+    * [Gun upgrades](https://github.com/WilliamEz/CustomDrones/wiki/Gun-upgrades)
 * Items
     * [Tools](https://github.com/WilliamEz/CustomDrones/wiki/Tools)
     * [Recovering items](https://github.com/WilliamEz/CustomDrones/wiki/Recovering-items)
