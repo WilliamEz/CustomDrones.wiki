@@ -19,3 +19,7 @@ The maximum locking range is 64 blocks. If there is no locked entity, then the s
 Like drones, these guns have battery (indicated like tools damage).  
 Each shot consumes 10 battery, and for homing plasma gun, the shot consumes more battery based on how far the locked entity is.  
 When the battery is almost depleted, make sure you have battery recovering items in your inventory. When battery is out, the gun will consume the first item it finds to recover battery.
+
+## Gun upgrades
+Like upgrading drones with modules, you can also upgrade your guns.
+[Gun upgrades](https://github.com/WilliamEz/CustomDrones/wiki/Gun-upgrades)
