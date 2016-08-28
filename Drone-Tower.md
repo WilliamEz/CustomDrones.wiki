@@ -1,4 +1,4 @@
-## Rare buildings in the overworld and Nether containing drones and treasures!
+### Rare buildings in the overworld and Nether containing drones and treasures!
 ![](http://i.imgur.com/4V89rIO.png)
 
 ### There are many variations depending on what biome the tower is located in.
