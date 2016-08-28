@@ -12,6 +12,6 @@
 ### There usually are 4 floors above the surface, and many many floors below.
 ### The deeper you go, the more guarding drones there are, and the more and rarer loots you will find.
 ### And occasionally you will find a room with a Big baby drone in it, that room is extra difficult thus the loots are extra-plenty!
-![]http://i.imgur.com/2tNeFWm.png)
+![](http://i.imgur.com/2tNeFWm.png)
 
 ### The loots include drone bits, drone parts, materials to craft drone stuffs, drone mods, and gun upgrades.
