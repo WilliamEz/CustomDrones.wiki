@@ -1,5 +1,4 @@
-## Are drones in the wild too uncommon for you? Or perhaps they are too easy to beat?
-Then find structures like this, challenges await you!
+## Rare buildings in the overworld and Nether containing drones and treasures!
 ![](http://i.imgur.com/4V89rIO.png)
 
 ### There are many variations depending on what biome the tower is located in.
