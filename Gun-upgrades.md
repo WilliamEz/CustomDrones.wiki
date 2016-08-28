@@ -36,6 +36,7 @@ You've seen something like +5 battery cost and/or x2 battery cost. The first is 
 They work like this:
 * First add all "additional costs" from upgrades to the original 10+ battery/shot cost.
 * Then multiply the added cost with all the "cost scales" from upgrades to get the total cost.
+
 For example, you have a Homing plasma gun with Scatter and Explosion installed, shooting at a sheep 16 blocks away.
 * First, the battery cost is 10.
 * Second, the "homing" battery cost is 4 (square root of 16)
